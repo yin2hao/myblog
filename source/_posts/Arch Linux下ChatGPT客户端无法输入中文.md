@@ -51,6 +51,6 @@ SDL_IM_MODULE=fcitx
 GLFW_IM_MODULE=ibus
 ```
 
-![Fcitx 环境变量配置](../images/14/image%202.png)
+![Fcitx 环境变量配置](https://picgocloud.com/m/8prdf4vz/8abedc51-5783-4f46-9f56-673cfac29373.png)
 
 参考：[在 Wayland 下使用 Fcitx 5](https://fcitx-im.org/wiki/Using_Fcitx_5_on_Wayland/zh-cn)

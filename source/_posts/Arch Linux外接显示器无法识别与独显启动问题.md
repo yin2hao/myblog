@@ -13,11 +13,11 @@ tags:
 
 刚装好系统时，笔记本内屏和外接显示器都能正常显示。一次重启后，Linux 只能使用内屏，外接显示器无法识别。系统日志中持续出现 KWin Wayland 和 KScreen 相关记录。
 
-![KWin Wayland 和 KScreen 日志](../images/13/image.png)
+![KWin Wayland 和 KScreen 日志](https://picgocloud.com/m/8prdf4vz/80e846e2-02fc-41a4-b232-8c01b92a33f6.png)
 
 我尝试用 `optimus-manager` 从集显模式切换到混合输出模式。每次切换时，`optimus-manager-qt` 都会报错，切换无法完成。
 
-![optimus-manager 错误日志](../images/13/image%201.png)
+![optimus-manager 错误日志](https://picgocloud.com/m/8prdf4vz/7e25808c-f6a5-4afa-9226-4587b5b4a491.png)
 
 查看崩溃日志后，我发现故障发生在启动 NVIDIA 显卡的阶段。显卡启用失败后，桌面也无法使用连接到独显的外接显示接口。
 
