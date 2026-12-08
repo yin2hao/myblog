@@ -90,7 +90,7 @@ tags:
 本来是没什么问题，按理来说做到这一步，正常进入系统之后就可以跑路了，但是
 
 
-![8d934d683d1dd8ebcab8e7dd78bb78ec\.jpg](../images/15/image%204.jpg.jpg)
+![8d934d683d1dd8ebcab8e7dd78bb78ec\.jpg](../images/15/image%204.jpg)
 
 赴汤蹈火啊老师\(bushi\)
 
