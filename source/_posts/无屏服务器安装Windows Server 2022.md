@@ -32,7 +32,7 @@ tags:
 
 但是这个服务器是整个机柜，没有自带显示器或键盘，需要外接。据了解，老师尝试过外接显示器，但似乎 VGA 接口是坏的，不清楚是接口还是显示器有问题，总之之前没能成功外接
 
-![image\.png](../images/15/image.png)
+![image\.png](https://picgocloud.com/m/8prdf4vz/8d9d53e1-3c41-4d84-a9fe-1f9820407767.png)
 
 另外一个老师提供了另一种解决方案：通过网线的方式接入并且查看
 
@@ -43,7 +43,7 @@ tags:
 我以为的解决方案：通过网线的方式将笔记本的显示器作为一个外接屏来显示服务器的桌面来进行管理，但是我完全没有听说过这个方法。在网上搜索教程也似乎没有这一方面的。
 询问得知，老师的意思是通过网线的方式连接上设备之后，配置好子网掩码和 IP，直接通过前端控制台的方式访问
 
-![7b0ab5c1\-228d\-4627\-9c26\-582394d62e46\.png](../images/15/image%203.png)
+![7b0ab5c1\-228d\-4627\-9c26\-582394d62e46\.png](https://picgocloud.com/m/8prdf4vz/0fabbf64-436c-472a-bc49-2dd843b34a0c.png)
 
 但是在完全没有操作系统的情况下，它是怎么有的前端控制台呢？为什么还能使用 VNC 或者虚拟控制台这种东西？
 
@@ -78,7 +78,7 @@ tags:
 
 3. 一个 C 盘系统分区
 
-![image\.png](../images/15/image%202.png)
+![image\.png](https://picgocloud.com/m/8prdf4vz/8901ca9a-152d-47bf-8ed8-5bc902aa7d95.png)
 
 查阅 GPT 才知道，MBR 分区模式对于 Legacy BIOS 来说是专属的引导方式。在这种情况下，它不会强制新建单独的引导分区，而是允许将引导直接放在系统分区里面。
 
@@ -90,7 +90,7 @@ tags:
 本来是没什么问题，按理来说做到这一步，正常进入系统之后就可以跑路了，但是
 
 
-![8d934d683d1dd8ebcab8e7dd78bb78ec\.jpg](../images/15/image%204.jpg)
+![8d934d683d1dd8ebcab8e7dd78bb78ec\.jpg](https://picgocloud.com/m/8prdf4vz/8ce91b08-118d-4759-9079-33209e6dcbf9.jpg)
 
 赴汤蹈火啊老师\(bushi\)
 
@@ -102,7 +102,7 @@ tags:
 
 我找一下这台设备的设备管理器，一般识别到的 GPU 设备会放在显示适配器中
 
-![image\.png](../images/15/image%201.png)
+![image\.png](https://picgocloud.com/m/8prdf4vz/f4ab1afb-42a2-48f8-9f1d-d25a6eb67b47.png)
 
 但是显示适配器中显示只有一张识别到的显卡，查阅 硬件Id 之后，发现是 BMC 板载集成显卡。也就意味着，英伟达独立显卡并没有被识别到驱动
 
