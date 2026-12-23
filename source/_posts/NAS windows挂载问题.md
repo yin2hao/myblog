@@ -21,7 +21,7 @@ https://learn\.microsoft\.com/en\-us/answers/questions/4208421/file\-explorer\-s
 
 为了避免这种问题，可以选择到卡死的时候取消挂载网络位置，也可以选择
 
-![image\.png](../images/16/image%203.png)
+![image\.png](https://picgocloud.com/m/8prdf4vz/2cdecc60-0ddb-42db-95ce-f2afeacc4c75.png)
 
 在这个地方添加，这种添加方式不会注册盘符，而资源管理器的自动轮询只会轮询有盘符的驱动
 

@@ -8,7 +8,7 @@ tags:
 
 ## oidc 问题与反向代理的米奇妙妙反应
 
-![image\.png](../images/17/image.png)
+![image\.png](https://picgocloud.com/m/8prdf4vz/c3f6060b-7c8c-4197-a9ee-55e040bc61ad.png)
 
 朋友写了一个 OIDC， 接入校园认证系统，我寻思把我的项目也加上 OIDC。把所有的配置都填好了之后却发现用不了，跳转 ODIC 的时候显示错误
 
@@ -71,4 +71,4 @@ curl.exe -s -D - -o NUL "https://*.*.*/oauth2/authorization/cqut"
 
 这个简单，我将我的 ip 地址添加到 redirect\_uri 就行了，但是
 
-![PixPin\_2026\-12\-13\_15\-39\-16\.png](../images/17/image2.png)
+![PixPin\_2026\-12\-13\_15\-39\-16\.png](https://picgocloud.com/m/8prdf4vz/e663c7fc-4d79-406a-96a6-dc4cb49528b2.png)
